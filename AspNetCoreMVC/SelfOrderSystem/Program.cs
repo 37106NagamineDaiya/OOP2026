@@ -81,7 +81,7 @@ app.UseStaticFiles();
 app.UseRouting();
 
 // 追加
-app.UseSession(); // このリクエストでSession を使えるようにする
+app.UseSession(); // このリクエストでSession を使えるようにする。
 /////////
 
 app.UseAuthorization();
